@@ -1,0 +1,23 @@
+
+*{
+    margin: 0;
+    padding: 0;
+
+}
+p{
+    font-size: 40px;
+    font-weight: 700;
+    padding-inline: 100px;
+    padding-top: 100px;
+}
+p span{
+    color: red;
+}
+p::after{
+    content: '';
+    display: inline-block;
+    margin-left: 5px;
+    width: 3px;
+    height: 36px;
+    background-color: red;
+}
